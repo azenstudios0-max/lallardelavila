@@ -1,0 +1,8 @@
+{
+  "name": "lallardelavila",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./dist/spa",
+    "not_found_handling": "single-page-application"
+  }
+}

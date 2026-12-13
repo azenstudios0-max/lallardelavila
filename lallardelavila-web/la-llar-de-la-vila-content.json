@@ -1,0 +1,170 @@
+{
+  "site": {
+    "name": "La Llar de la Vila",
+    "language": "es",
+    "description": "La Llar de la Vila - Restaurante de pizzas artesanales en Vilafranca del Penedès",
+    "title": "La Llar de la Vila",
+    "favicon": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fc134f1bdb010446d867e927158634272"
+  },
+  "navigation": [
+    {
+      "label": "Historia",
+      "id": "history"
+    },
+    {
+      "label": "Carta",
+      "id": "menu"
+    },
+    {
+      "label": "Tradición",
+      "id": "tradition"
+    },
+    {
+      "label": "Contacto",
+      "id": "contact"
+    }
+  ],
+  "hero": {
+    "id": "hero",
+    "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fd280f2df600846fcbe292f7d02194100?format=webp&width=3840&height=2160"
+  },
+  "history": {
+    "id": "history",
+    "title": [
+      "LA LLAR",
+      "DE LA VILA"
+    ],
+    "backgroundImage": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fc81093ff6d6745c59ce3bde63151f15e?format=webp&width=1200&height=1600",
+    "images": [
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F6ed2f9a3b02749b292acac9087f5f928",
+        "alt": "Restaurant exterior 1"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F5c3b0c5462f84109a68638db6aee7657",
+        "alt": "Restaurant exterior 2"
+      }
+    ],
+    "paragraphs": [
+      "Fundado en 1989 en el corazón de Vilafranca del Penedès, este restaurante nació con un enfoque artesanal dedicado al perfeccionamiento de la masa de pizza. Tras años de crecimiento y superación de retos, el equipo decidió profesionalizarse aún más sumergiéndose en la cultura y gastronomía de Italia.",
+      "Esta evolución culminó en una importante reforma en 2016, transformando el local en un espacio que combina su experiencia acumulada con una identidad italiana más auténtica. Hoy en día, el restaurante se define por su pasión por el aprendizaje continuo y su compromiso con la calidad hacia sus clientes."
+    ]
+  },
+  "menu": {
+    "id": "menu",
+    "title": "Carta",
+    "images": [
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F2dff026074b84fd79b4e4617970f069a?format=webp&width=800&height=1200",
+        "alt": "Dish 1"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F62ef8f5697a6479b8c0df58f90c7c223?format=webp&width=800&height=1200",
+        "alt": "Dish 2"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F745ef80281f24fc884847d5048646fab?format=webp&width=800&height=1200",
+        "alt": "Dish 3"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fd027a74101364ebebd0321511cdcc348?format=webp&width=800&height=1200",
+        "alt": "Dish 4"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F8154ceedfed44e6f9d06e7590df7ad3e?format=webp&width=800&height=1200",
+        "alt": "Dish 5"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F12fb2958158f47c58bb679e2aee96cf6?format=webp&width=800&height=1200",
+        "alt": "Dish 6"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F18a0512ec8d64f7398895d9ce6115c0e?format=webp&width=800&height=1200",
+        "alt": "Dish 7"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fe2ce40f818644a7198e05d53da0d9393?format=webp&width=800&height=1200",
+        "alt": "Dish 8"
+      },
+      {
+        "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F460019e59b164f118006f9af39108aba?format=webp&width=800&height=1200",
+        "alt": "Dish 9"
+      }
+    ],
+    "documentUrl": "/carta.pdf"
+  },
+  "tradition": {
+    "id": "tradition",
+    "items": [
+      {
+        "title": [
+          "HORNO DE",
+          "LEÑA"
+        ],
+        "image": {
+          "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2F9e6ee5613b514134a29be9b2859f58fb?format=webp&width=800&height=1200",
+          "alt": "Horno de Leña"
+        },
+        "description": "Nuestro horno de leña está construido con base de piedra como era tradición.\n\nLa base de piedra ayuda a mantener los lípidos sin alterar la masa. Combinando con el ahumado de la mejor leña de olivo, adquirimos un estimulante y singular perfume, que cede a un gusto superior, crujiente y exquisito."
+      },
+      {
+        "title": [
+          "VALORES Y",
+          "TRADICIONES",
+          "ITALIANAS"
+        ],
+        "image": {
+          "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Ff5b51c7fad13423f813cc1c59b62d2e6?format=webp&width=800&height=1200",
+          "alt": "Valores y Tradiciones"
+        },
+        "description": "El arte de nuestro acogedor restaurante, donde demostramos la pasión que sentimos al detalle.\n\nJunto a la ayuda del artista que realizó estos esmerados trabajos.",
+        "mobileVisible": false
+      },
+      {
+        "title": [
+          "PRODUCTO",
+          "MASA MADRE"
+        ],
+        "image": {
+          "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fdabcb8d3c4ff490ea8096efb01a2bcf7?format=webp&width=800&height=1200",
+          "alt": "Producto Masa Madre"
+        },
+        "description": "La masa madre es una de las técnicas más antiguas que existe desde muchos años, nuestra masa se deja en reposo mínimo una semana antes de ser servida al cliente.\n\nCon esta técnica logramos satisfacer al cliente con una pre digestión ligera."
+      }
+    ]
+  },
+  "contact": {
+    "id": "contact",
+    "mapImage": {
+      "src": "https://cdn.builder.io/api/v1/image/assets%2F276226af20c5477a85015b92ab0b0c0b%2Fd28d2e5e0f344842aa9f27c1588901ec?format=webp&width=1920&height=2560",
+      "alt": "Vilafranca del Penedès",
+      "desktopVisible": true,
+      "mobileVisible": false
+    },
+    "mapsUrl": "https://maps.app.goo.gl/5eisLCkCL7sbLYHq5",
+    "phone": {
+      "restaurantAndDelivery": "+34 938 90 06 49",
+      "reservations": "+34 628 444 185"
+    },
+    "email": {
+      "reservations": "reservas@lallardelavila.com",
+      "administration": "gestiones@lallardelavila.com"
+    },
+    "address": {
+      "name": "La Llar de la Vila",
+      "street": "Rambla de Nostra Senyora 39",
+      "city": "Vilafranca del Penedès",
+      "postalCode": "08720"
+    },
+    "hours": {
+      "lunes": "19:30 h - 00:00h",
+      "martes": "19:30 h - 00:00h",
+      "miércoles": "19:30 h - 00:00h",
+      "jueves": "19:30 h - 00:00 h",
+      "viernes": "19:30 h - 00:00 h",
+      "sábado": "19:30 h - 00:00 h",
+      "domingo": "19:30 h - 00:00 h"
+    },
+    "holidayNotice": "Abierto todos los festivos y vigilias"
+  }
+}
